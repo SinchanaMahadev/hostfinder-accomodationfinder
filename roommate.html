@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=SUSE:wght@100..800&display=swap" rel="stylesheet">
+
+    <title>Roommate Finder</title>
+    <link rel="stylesheet" href="roommate-style.css">
+
+</head>
+
+<body>
+    <div id="logobar">
+        <a href="#" id="logo">RoommateFinder</a>
+    </div>
+    <div class="navbar">
+        <div>
+            <a href="index.html">HostFinder</a>
+            <a href="#logobar">Home</a>
+            <!-- <a href="#footer">Contact</a> -->
+            <!-- <a href="#" onclick="openLoginModal()">Login</a> -->
+            <a href="user.html">Profile</a>
+
+        </div>
+    </div>
+    <main id="bg">
+
+        <section class="hero">
+            <h1>Looking for a roommate?</h1>
+            <h2>We've got you covered.</h2>
+            <p>Finding a suitable roommate in an unfamiliar location can be challenging.
+                <br>The Roommate Matching feature is designed to facilitate users in finding compatible roommates based on their preferences and
+                requirements. This feature is particularly useful for students, professionals, and individuals looking
+                for shared accommodations.</p>
+        </section>
+
+        <section class="section">
+            <h1>Suggestions</h1>
+            <div class="roommates">
+                <!-- Roommate cards dynamically added here -->
+            </div>
+        </section>
+
+        <!-- Roommate Details Modal -->
+        <div id="roommateModal" class="modal">
+            <div class="modal-content">
+                <!-- <div class="close" onclick="closeRoommateModal()">&times;</div> -->
+                <div class="modal-body">
+                    <!-- Image -->
+                    <div class="image-section">
+                        <img id="roommateImage" src="" alt="Roommate Image">
+                    </div>
+
+                    <!-- Details -->
+                    <div class="details-section">
+                        <span class="close">&times;</span>
+                        <h2 id="roommateName"></h2>
+                        <hr>
+                        <p><strong>Age:</strong> <span id="roommateAge"></span></p>
+                        <p><strong>Gender:</strong> <span id="roommateGender"></span></p>
+                        <p><strong>Profession:</strong> <span id="roommateProfession"></span></p>
+                        <p><strong>Room Sharing:</strong> <span id="roommateRoomSharing"></span></p>
+                        <p><strong>Location:</strong> <span id="roommateLocation"></span></p>
+                        <p><strong>Description:</strong> <span id="roommateDescription"></span></p>
+                        <p><strong>Requirements:</strong> <span id="roommateRequirements"></span></p>
+                        <p><strong>Contact:</strong> <span id="roommateContact"></span></p>
+                        <p><strong>Email:</strong> <span id="roommateEmail"></span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- More roommate cards as needed -->
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p><b>Contact us:</b><br>
+            <u>Email</u><br>
+            <u>Facebook</u><br>
+            <u>Instagram</u><br>
+            <u>Twitter</u>
+        </p>
+        <p>Designed and developed by Suman&#9829;</p>
+        
+        <p>&copy; 2024 HostFinder. All rights reserved.</p>
+    </footer>
+
+    <script src="roommate-script.js"></script>
+</body>
+
+</html>
